@@ -16,8 +16,3 @@ Its main purpose is to
 - For the purpose of grouping modules together and providing a method for module lookup introduce a lightweight concept of a *package*.
 
 <small><sup>[*](#resolve-module-note)</sup> The ES specification explicitly [leaves the semantics for "HostResolveImportedModule" open to module implementations](https://tc39.github.io/ecma262/#sec-hostresolveimportedmodule)</small>
-
-
-
-
- and to inspect and modify their runtime state (i.e. the source code and definitions of the module) and b) group modules into *packages*
